@@ -1,1 +1,2 @@
-![de27ee6dd3409432fd0bb6dc7d25a9c9](https://github.com/lolzsteam/1/assets/142094540/1072f0ab-8ba1-4ea0-aa92-69b3feadc248)
+
+![twitch-yayincilari-eski-yayinlari-icin-telif-hakki-odemek-zorunda-kalabilir-1591693590-round](https://github.com/lolzsteam/1/assets/142094540/949b611c-0f68-4c0d-85af-b0be41ca182f)
